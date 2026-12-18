@@ -63,5 +63,3 @@ python -m iot23.ml.train --split scenario --models rf,xgb --max-rows-per-scenari
 ### Report
 `report/outline.md` maps every section to the file that provides its numbers.
 
-## Team
-- Name 1, Name 2, Name 3
